@@ -6,6 +6,7 @@
 
 <br>
 ## 1.About "Super New Roles"
+<br>
 This mod adds so many roles, so many modes and so many features.<br>
 One of the modes is "SuperHostRoles" where only the host needs to insert the mod to work.<br>
 It also includes custom hats. In addition to this mod's own, it includes skins from mods such as TheOtherRoles under the GPL license.<br>
