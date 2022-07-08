@@ -4,3 +4,4 @@
 
 ## 2.Social Network Accounts
 <p align="center"><a href="https://discord.gg/sbKwJpe6Xn"><img src="https://badgen.net/github/release/ykundesu/SuperNewRoles/">
+<p align="center"><a href="https://discord.gg/sbKwJpe6Xn"><img src="https://badgen.net/discord/members/sbKwJpe6Xn">
