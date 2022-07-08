@@ -1,2 +1,2 @@
 # [English](https://github.com/ykundesu/SuperNewRoles/wiki/English-Page)
-# [Japanese](https://github.com/ykundesu/SuperNewRoles/wiki/Japanese-Page)
+# [Japanese](https://github.com/ykundesu/SuperNewRoles/wiki/日本語)
