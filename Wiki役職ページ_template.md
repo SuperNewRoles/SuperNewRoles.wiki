@@ -25,3 +25,4 @@
 | <!--CustomOption名--> | <!--何が設定できるかの詳細説明--> |
 
 # その他
+- [ ] SuperHostRoles対応済み
