@@ -7,17 +7,19 @@
 ### 2.整合性の確認を使用する
 
 1. 更新したいフォルダのフォルダ名を[``Among Us``]に変更する。
-    ![更新したいフォルダのフォルダ名を[``Among Us``]に変更する。](Resource_HowTo_AmongUs_UDAndDG\HowTo_AmongUs_Update\2_1_Rename_Folder.png)
-    <img src="Resource_HowTo_AmongUs_UDAndDG/HowTo_AmongUs_Update/2_4_OldRelease.png" alt="v2022.10.25s" width="400">
+   ![2_1_Rename_Folder](https://user-images.githubusercontent.com/104145991/208734751-dbab38d7-45fc-40ac-9227-b87901e89f4c.png)
+   ![2_4_OldRelease](https://user-images.githubusercontent.com/104145991/208735041-071c8fcf-a2fe-4cde-85e2-7a7de2c8d676.png)
 
 2. SteamのAmongUsの場合、Among Usのページから管理のボタンを押しそこからプロパティを開く。
-    ![Property](Resource_HowTo_AmongUs_UDAndDG/HowTo_AmongUs_Update/2_2_AmongUs_Property.png)
+   ![2_2_AmongUs_Property](https://user-images.githubusercontent.com/104145991/208735253-4e9ecffc-82b8-4240-9f86-f4d2074f1c89.png)
 
 3. ローカルファイルタブから[整合性の確認]を押す。
-    ![整合性の確認](Resource_HowTo_AmongUs_UDAndDG/HowTo_AmongUs_Update/2_3_Seigosei.png)
+   ![2_3_Seigosei](https://user-images.githubusercontent.com/104145991/208735331-bbee2d80-4bd2-4aae-a1d6-8c2301f1a5fb.png)
+
 
 4. [``Among Us``]フォルダの[``Among Us.exe``]を起動すると、最新バージョンのAmong Usに更新されている。
-    <img src="Resource_HowTo_AmongUs_UDAndDG/HowTo_AmongUs_Update/2_4_OldRelease.png" alt="v2022.12.14s" width="400">
+   ![2_5_LastRelease](https://user-images.githubusercontent.com/104145991/208735385-8bf570ac-52f0-4eb7-9ec6-3f0adacbfdef.png)
+
 
 ## Epicの方法
 
