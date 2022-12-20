@@ -4,8 +4,8 @@
  - 説明
    - AmongUs関連
      - [[Steam版AmongUsのバージョン変更について]]
-        
-        <br>
+    <br>
+
    - Mod関連
      - [[導入方法]]
 
