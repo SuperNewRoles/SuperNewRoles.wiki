@@ -12,7 +12,7 @@
        <!-- [ClientMode.md]ページの [# 開始制限について]へのリンク -->
      - [強制退出について](https://github.com/ykundesu/SuperNewRoles/wiki/ClientMode#%E5%BC%B7%E5%88%B6%E9%80%80%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
        <!-- [ClientMode.md]ページの [# 強制退出について]へのリンク -->
-
+     - [[バグ報告について_BugReport]]
 <hr>
 
  - [[役職一覧]] ( 五十音順 )
