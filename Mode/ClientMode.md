@@ -7,8 +7,11 @@
 - HostとMod導入状態が異なる参加者がいる場合、開始ボタンが消えます。
   - HostとMod導入状態が異なる参加者
     - バニラ状態の参加者
+      - <img src="https://user-images.githubusercontent.com/104145991/209705435-51aabeb9-f2f8-4449-a1e9-07a5167b7db1.png" alt="バニラ状態の参加者" title="バニラ状態の参加者" width="535" height="320">
     - 他Mod導入者(Modの認識はバニラ参加者になる)
     - Hostと異なるバージョンのSNRを導入している参加者
+      - <img src="https://user-images.githubusercontent.com/104145991/209706242-4a86fdbf-f854-48b6-ba3a-612452c6fb06.png" alt="Hostと異なるバージョンのSNRを導入している参加者" title="Hostと異なるバージョンのSNRを導入している参加者" width="535" height="320">
+      - <img src="https://user-images.githubusercontent.com/104145991/209705656-d4c17e58-6cbe-40c6-b8a9-6dc56d73da31.png" alt="Hostと異なるバージョンのSNRを導入している参加者" title="Hostと異なるバージョンのSNRを導入している参加者" width="535" height="320">
 
 # 強制退出について
 ## 強制退出が必要な理由
@@ -30,4 +33,7 @@
 
 ## 強制退出の条件
 - HostがSNRを導入していない場合。
+  - <img src="https://user-images.githubusercontent.com/104145991/209704236-d2d8a216-9351-465a-af52-eda523b1bb25.png" alt="HostがSNRを導入していない場合" title="HostがSNRを導入していない場合" width="535" height="320">
 - Hostが導入しているSNRのバージョンが、自身が導入しているSNRバージョンと異なる場合。
+  - <img src="https://user-images.githubusercontent.com/104145991/209706368-e124b103-fa50-4502-b862-f527710a05ef.png" alt="Hostが導入しているSNRのバージョンが、自身が導入しているSNRバージョンと異なる場合" title="Hostが導入しているSNRのバージョンが、自身が導入しているSNRバージョンと異なる場合" width="535" height="320">
+  - <img src="https://user-images.githubusercontent.com/104145991/209705842-c3bd0487-6263-4993-b33f-4fe779610479.png" alt="Hostが導入しているSNRのバージョンが、自身が導入しているSNRバージョンと異なる場合" title="Hostが導入しているSNRのバージョンが、自身が導入しているSNRバージョンと異なる場合" width="535" height="320">
