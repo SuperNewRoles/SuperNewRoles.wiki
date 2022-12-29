@@ -11,4 +11,4 @@
 3. [モード設定]をオン]にする。
 4. モードを[SuperHostRoles]に変更する。
 
-<img src="" alt="SHRの設定方法" title="SHRの設定方法" width="535" height="320">
+<img src="https://user-images.githubusercontent.com/104145991/209904758-1cd81975-2038-4e47-b815-2e2003374d2f.png" alt="SHRの設定方法" title="SHRの設定方法" width="535" height="320">
