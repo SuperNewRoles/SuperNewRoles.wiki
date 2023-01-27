@@ -75,7 +75,7 @@
     - <img src="https://user-images.githubusercontent.com/104145991/215019772-0ae4f6ff-4dda-4f71-a275-c28d3ef276cf.png" alt="log取得方法_任意保存" title="log取得方法_任意保存" width="50%" height="50%">
     - ファイル名構成
       - ``yyMMdd_HHmmss_vバージョン_ブランチ名_Memo.log``
-      - ``(年月日__vバージョン_ブランチ名(基本はmaster)_Memo.log)``
+      - ``(年月日_時分秒_vバージョン_ブランチ名(基本はmaster)_Memo.log)``
       - ``Memo``は使用したコマンドを示す文字列、あるいは任意で設定した文字列。
         - KeyCommandVia:
           - キーコマンドを使用した際に付けられる名前です。
