@@ -4,6 +4,7 @@
  - 説明
    - AmongUs関連
      - [[Steam版AmongUsのバージョン変更について]]
+     - [[Victoria_Tの修正方法]]
     <br>
 
    - Mod関連
