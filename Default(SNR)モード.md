@@ -1,6 +1,6 @@
 # 概要
 - SNRに実装されているほぼ全ての役職が使用可能なモードです。
-  - 人狼と騎士のみ使用出来ません([人狼モード](https://github.com/ykundesu/SuperNewRoles/wiki/%E4%BA%BA%E7%8B%BC%E3%83%A2%E3%83%BC%E3%83%89)専用)。
+  - [人狼モード](https://github.com/ykundesu/SuperNewRoles/wiki/%E4%BA%BA%E7%8B%BC%E3%83%A2%E3%83%BC%E3%83%89)やケイドロモードなどのモード専用ロールは除きます。
 - プレイヤー全員に同じバージョンのMODの導入が必要です。
   - [導入方法](https://github.com/ykundesu/SuperNewRoles/wiki/%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
 - ホストモードでは実装不可能な役職でも遊べます。
