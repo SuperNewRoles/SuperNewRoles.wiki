@@ -1,6 +1,7 @@
 # 説明
 - Defaultモードの**機能制限版**に当たります。
 - その代わりにホストが導入していれば、非導入者もMod追加役職をプレイすることができるモードです。
+- こちらのモードを使用する際は、SNR設定の「PC以外をキックする」をオフにして使用してください。
 
 # 対応役職
 - [SuperHostRoles 対応役職 表](https://github.com/ykundesu/SuperNewRoles/wiki/%E5%BD%B9%E8%81%B7%E4%B8%80%E8%A6%A7#superhostroles-%E5%AF%BE%E5%BF%9C%E5%BD%B9%E8%81%B7)
