@@ -4,6 +4,8 @@
  - 説明
    - AmongUs関連
      - [[Steam版AmongUsのバージョン変更について]]
+       - [アップデート](https://github.com/ykundesu/SuperNewRoles/wiki/AmongUs%E3%81%AE%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88) 
+       - [ダウングレード](https://github.com/ykundesu/SuperNewRoles/wiki/AmongUs%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%89)
      - [[Victoria_Tの修正方法]]
      - [[部屋作成不可能及びゲーム参加不可能の場合]]
     <br><br>
