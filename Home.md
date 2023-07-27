@@ -6,7 +6,7 @@ SuperNewRolesはAmong UsのModです。
 - 2023/07/01 作成 => [作成時の記述](https://github.com/ykundesu/SuperNewRoles/wiki/Home/1be6c082ddb8887c04143d23484459c2aa8b66b2#shr%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%99%82%E3%81%AF-snr-v1800-%E4%BB%A5%E9%99%8D%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E4%B8%8B%E3%81%95%E3%81%84)
 - 2023/07/09 追記 => [ v1.8.1.3は非公開部屋で2023.6.23対応していることを追記 ](https://github.com/ykundesu/SuperNewRoles/wiki/Home/624a055d3a755ce29e81ec98eb9bad474f9a4a9b)
   - SNR公式サーバでの該当アナウンス => [ [https://discord.com/channels/1019959796289523832/1020575094663282758/1123566035275108422](https://discord.com/channels/1019959796289523832/1020575094663282758/1123566035275108422) ]
-- 2023/07/27 大幅変更
+- 2023/07/27 大幅変更 <!-- => [ 変更時内容 ](https://github.com/ykundesu/SuperNewRoles/wiki/Home/11bd1d2a63cbdde77e0421ca92485a4d4e1c1f2b) -->
   - タイトル変更
     - 「~~SHRモードを公開部屋で使用する時は, SNR v1.8.0.0 以降を使用しないで下さい。~~」<br>**=>** 「**SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません。**」
 
