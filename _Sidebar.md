@@ -16,6 +16,7 @@
        <!-- [ClientMode.md]ページの [# 開始制限について]へのリンク -->
      - [強制退出について](https://github.com/ykundesu/SuperNewRoles/wiki/ClientMode#%E5%BC%B7%E5%88%B6%E9%80%80%E5%87%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
        <!-- [ClientMode.md]ページの [# 強制退出について]へのリンク -->
+     - [[マッチメイキングについて]]
      - [[解析について]]<br><br>
      - [SHRモードについて<br>(Hostが導入していれば<br>全員がMod役職(機能制限版)を<br>使用可能なモード)](https://github.com/ykundesu/SuperNewRoles/wiki/SuperHostRoles%28SHR%29%E3%83%A2%E3%83%BC%E3%83%89)<br><br>
      - [[バグ報告について_BugReport]]
