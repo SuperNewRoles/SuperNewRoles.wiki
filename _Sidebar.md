@@ -19,7 +19,7 @@
      - [[マッチメイキングについて]]
      - [[解析について]]<br><br>
      - [SHRモードについて<br>(Hostが導入していれば<br>全員がMod役職(機能制限版)を<br>使用可能なモード)](https://github.com/ykundesu/SuperNewRoles/wiki/SuperHostRoles%28SHR%29%E3%83%A2%E3%83%BC%E3%83%89)<br><br>
-     - [[役職提案提案について]]<br><br>
+     - [[役職提案について]]<br><br>
      - [[バグ報告について_BugReport]]
      - [[報告済みのバグ_ReportedBug]]
      - [[修正済みのバグ]]
