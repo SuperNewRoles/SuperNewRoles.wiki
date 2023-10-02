@@ -6,12 +6,14 @@ SuperNewRolesはAmong UsのModです。
 - これにより、部屋を公開した際再び非導入者目線でのマッチングに部屋が出るようになりました。
 - MOD部屋だとわからずに部屋にはいってしまった非導入者が公式に問い合わせする等が相次いでいたようですので、**非公式のMOD部屋であることを説明した上で**試合をしてください。
 
+# ⚠警告
+- 現在情報なし
+
 # 🔵使用上の注意
 - 現在情報なし
 ***
 <details><summary>過去の警告</summary><div>
 
-# ⚠警告
 ## SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.2.0以前)。
 - 2023/07/01 作成 => [作成時の記述](https://github.com/ykundesu/SuperNewRoles/wiki/Home/1be6c082ddb8887c04143d23484459c2aa8b66b2#shr%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E6%99%82%E3%81%AF-snr-v1800-%E4%BB%A5%E9%99%8D%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%AA%E3%81%84%E3%81%A7%E4%B8%8B%E3%81%95%E3%81%84)
 - 2023/07/09 追記 => [ v1.8.1.3は非公開部屋で2023.6.23対応していることを追記 ](https://github.com/ykundesu/SuperNewRoles/wiki/Home/624a055d3a755ce29e81ec98eb9bad474f9a4a9b)
