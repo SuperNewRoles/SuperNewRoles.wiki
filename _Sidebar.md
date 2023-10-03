@@ -215,7 +215,7 @@
 
 - [[アサシンとマーリン]]
 - [[独裁者と革命家]]
- [[3匹の仔豚]]</div></details>
+- [[3匹の仔豚]]</div></details>
 <details><summary>[[重複役職]]</summary><div>
 
 - [[狼憑き]]
