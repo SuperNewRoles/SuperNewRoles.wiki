@@ -45,7 +45,7 @@
     - [[VanillaHnsモード]]</div></details>
 <hr>
 
- - [[役職一覧]] (ゲーム内リスト順)
+- [[役職一覧]] (ゲーム内リスト順)
 <details><summary>[[インポスター役職]]</summary><div>
 
 - [[波動砲]]
@@ -226,6 +226,66 @@
 - [[ラバーズ]]
 - [[クラード]]
 - [[ジャンボ]]</div></details>
+<hr>
+
+<details><summary>[[マップ改造]]</summary><div>
+
+<details><summary>The Skeld</summary><div>
+
+- 無し
+
+</div></details>
+
+<details><summary>Mira HQ</summary><div>
+
+- [[ベントを追加する]]
+- [[バイタルを追加する]]
+
+</div></details>
+
+<details><summary>Polus</summary><div>
+
+- [[ランダムスポーン]]
+- [[ベントを追加する]]
+- [[標本室にバイタルを移動する]]
+
+</div></details>
+
+<details><summary>Airship</summary><div>
+
+- [[ランダムスポーン]]
+- [[シークレットルームを追加する]]
+- [[ベントを追加する]]
+- [[昇降機のリフトを無効化する]]
+- [[アーカイブのアドミンを使用不可にする]]
+- [[配電盤を移動する]]
+- [[配線タスクを追加する]]
+- [[壁越しにタスクを出来ない]]
+- [[会議後に電気室のドアをシャッフルする]]
+- [[昇降機の上下の影を変更する]]
+- [[昇降機のダウンロードタスクを移動する]]
+
+</div></details>
+
+<details><summary>The Fungle</summary><div>
+
+- [[スポーン方法]]
+- [[ジップラインの設定]]
+- [[カメラの設定]]
+- [[キノコカオスの設定]]
+- [[アドミンを追加する]]
+- [[停電サボタージュを追加する]]
+
+</div></details>
+
+<details><summary>Agartha</summary><div>
+
+- [[ランダムスポーン]]
+
+</div></details>
+
+</div></details>
+
 <hr>
 
 - [[Wiki役職ページ_template]]
