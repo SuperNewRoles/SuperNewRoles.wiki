@@ -289,3 +289,4 @@
 <hr>
 
 - [[Wiki役職ページ_template]]
+- [[WikiGeneric設定ページ_template]]
