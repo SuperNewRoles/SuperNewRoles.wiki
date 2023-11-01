@@ -228,7 +228,7 @@
 - [[ジャンボ]]</div></details>
 <hr>
 
-<details><summary>[[マップ改造]]</summary><div>
+<details><summary>マップ改造</summary><div>
 
 <details><summary>The Skeld</summary><div>
 
