@@ -45,9 +45,22 @@
     - [[VanillaHnsモード]]</div></details>
 <hr>
 
+<details><summary>役職概要</summary><div>
+
+- [[インポスター役職]]
+- [[クルーメイト役職]]
+- [[マッドメイト＆ジャッカルフレンズ役職]]
+- [[第三陣営役職]]
+- [[コンビネーション役職]]
+- [[重複役職]]
+
+</div></details>
+
+<hr>
+
 #### [[役職一覧]] (ゲーム内リスト順)
-##### [[インポスター役職]]
-<details><summary>インポスター役職一覧</summary><div>
+
+<details><summary>インポスター役職</summary><div>
 
 - [[波動砲]]
 - [[スラッガー]]
@@ -108,8 +121,7 @@
 - [[スマッシャー]]
 - [[人狼]] (人狼モード限定)</div></details>
 
-##### [[クルーメイト役職]]
-<details><summary>クルーメイト役職一覧</summary><div>
+<details><summary>クルーメイト役職</summary><div>
 
 - [[シェリフ]]
 - [[リモートシェリフ]]
@@ -161,8 +173,7 @@
 - [[イカ]]
 - [[ナイスメカニック]]</div></details>
 
-##### [[マッドメイト＆ジャッカルフレンズ]]
-<details><summary>マッドメイト＆ジャッカルフレンズ役職一覧</summary><div>
+<details><summary>マッドメイト＆ジャッカルフレンズ役職</summary><div>
 
 - [[マッドメイト]]
 - [[黒猫]]
@@ -181,8 +192,7 @@
 - [[シーアフレンズ]]
 - [[メイヤーフレンズ]]</div></details>
 
-##### [[第三陣営役職]]
-<details><summary>第三陣営役職一覧</summary><div>
+<details><summary>第三陣営役職</summary><div>
 
 - [[ジャッカル]]
 - [[テレポートジャッカル]]
@@ -223,14 +233,13 @@
 - [[モイラ]]
 - [[フランケンシュタイン]]</div></details>
 
-##### [[コンビネーション役職]]
-<details><summary>コンビネーション役職役職一覧</summary><div>
+<details><summary>コンビネーション役職役職</summary><div>
 
 - [[アサシンとマーリン]]
 - [[独裁者と革命家]]
 - [[3匹の仔豚]]</div></details>
-##### [[重複役職]]
-<details><summary>重複役職役職一覧</summary><div>
+
+<details><summary>重複役職役職</summary><div>
 
 - [[狼憑き]]
 - [[ラバーズ]]
