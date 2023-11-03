@@ -264,7 +264,7 @@
 
 <details><summary>Polus</summary><div>
 
-- [[ランダムスポーン]]
+- [ランダムスポーン](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%B3#polus)
 - [[ベントを追加する]]
 - [[標本室にバイタルを移動する]]
 
@@ -272,7 +272,7 @@
 
 <details><summary>Airship</summary><div>
 
-- [[ランダムスポーン]]
+- [ランダムスポーン](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%B3#airship)
 - [[シークレットルームを追加する]]
 - [[ベントを追加する]]
 - [[昇降機のリフトを無効化する]]
@@ -299,7 +299,7 @@
 
 <details><summary>Agartha</summary><div>
 
-- [[ランダムスポーン]]
+- [ランダムスポーン](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%83%A9%E3%83%B3%E3%83%80%E3%83%A0%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%B3#agartha)
 
 </div></details>
 
