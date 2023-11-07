@@ -1,5 +1,15 @@
 Welcome to the SuperNewRoles wiki!!<br>
-SuperNewRolesはAmong UsのModです。
+SuperNewRolesはAmong UsのModです。<br><br>
+
+# 免責事項
+- 原文
+  - This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC.
+  - Portions of the materials contained herein are property of Innersloth LLC.
+  - © Innersloth LLC.<br><br>
+- 訳
+  - SuperNewRolesはAmong UsやInnersloth LLCとは無関係であり、含まれるコンテンツはInnersloth LLCによって承認されたり、直接提供を受けているものではありません。
+  - 此処に含まれる素材の一部はInnersloth LLCの所有物です。
+  - © Innersloth LLC.
 
 # ⚠警告
 - 現在情報なし
