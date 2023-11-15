@@ -2,8 +2,8 @@
 ## サービス本体
 
 ## サービスの利用にあたって確認して頂きたいドキュメント
-- [SNRWeb 利用規約] () (現在未リンク)
-- [SNRWeb プライバシーポリシー] () (現在未リンク)<br><br>
+- [SNRWeb 利用規約](https://web.supernewroles.com/docs/terms)
+- [SNRWeb プライバシーポリシー](https://web.supernewroles.com/docs/privacy)<br><br>
 - [[SNRWebの利用時に送信する情報]]<br><br>
 
 ## 機能説明関連のドキュメント
