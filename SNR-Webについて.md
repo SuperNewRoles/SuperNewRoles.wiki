@@ -1,6 +1,6 @@
 # SNR Webに関するリンク
 ## サービス本体
-- https://web.supernewroles.com/ (現在停止中)
+- https://web.supernewroles.com/
 
 ## サービスの利用にあたって確認して頂きたいドキュメント
 - [SNRWeb 利用規約](https://web.supernewroles.com/docs/terms)
