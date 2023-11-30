@@ -1,6 +1,5 @@
 # 工事中
 
-<!--
 # 登録における注意点
 ## **アカウント登録はサイトで完結しません**
 - 登録には, [ウェブブラウザ](https://web.supernewroles.com/signup/)とリリース版SuperNewRoles(以下SNR)の部屋が必要になります。
@@ -22,9 +21,8 @@
 2. チャットに ``/gc``というコマンドを入力する。
 3. コードが発行される。
 
-<details><summary>操作方法_gif画像による説明</summary><img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/e82118ee-5177-430a-b6bb-311e46beefcd" alt="操作方法_gif画像による説明" title="操作方法_gif画像による説明" width="500px"></details>
+<details><summary>操作方法_gif画像による説明</summary><img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/efdcf619-0937-4bec-9b5e-c48a956cf295" alt="操作方法_gif画像による説明" title="操作方法_gif画像による説明" width="500px"></details>
 
 ## web側における登録方法
 1. [登録コードの生成方法](#登録コードの生成方法)で取得したコードを, 入力する。
 2. 登録したい, アカウント名, ユーザーid, パスワードを入力する。
--->
