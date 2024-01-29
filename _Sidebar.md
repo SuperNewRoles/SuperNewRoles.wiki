@@ -296,7 +296,7 @@
 
 <details><summary>The Fungle</summary><div>
 
-- [[スポーン方法]]
+- [[スポーン方法_Fungle]]
 - [[ジップラインの設定]]
 - [[カメラの設定]]
 - [[キノコカオスの設定]]
