@@ -27,6 +27,7 @@ SuperHostRoles未対応
 <details><summary>詳細仕様</summary><div>
 
 <!-- 込み入った仕様を書く場合はここに。折りたたまれます。-->
+
 </div></details>
 
 ## ゲーム設定
