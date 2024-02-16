@@ -5,6 +5,7 @@
 
 # 対応役職
 - [SuperHostRoles 対応役職 表](https://github.com/ykundesu/SuperNewRoles/wiki/%E5%BD%B9%E8%81%B7%E4%B8%80%E8%A6%A7#superhostroles-%E5%AF%BE%E5%BF%9C%E5%BD%B9%E8%81%B7)
+- バニラ役職, シェイプシフター, エンジニア, 科学者, 守護天使には対応しておりません。
 
 # 設定方法
 1. ホストとしてロビーに入る。
