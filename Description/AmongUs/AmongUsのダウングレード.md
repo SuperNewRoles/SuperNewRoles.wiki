@@ -30,17 +30,23 @@
 
   - <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/91fb408c-2598-4a6c-b548-e9d32f597455" alt="1_05_addBeta" title="1_05_addBeta" width="500px">
 
-6. ``public-previous - Previous live production version``を選択する。
+6. ダウンロードするバージョンを選択する
+- どちらが **[前回のバージョンか]** はその都度変わります, <br>インストールされたバージョンが別の物で合ったら切り替えて再度ダウンロードするようにして下さい。
+  - ``public-previous - Previous live production version``を選択する。
+    - <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/b99c0724-1196-49b4-b6b4-f981538ef00f" alt="1_06_01_Push_PreviousLiveProductionVersion" title="1_06_Push_PreviousLiveProductionVersion" width="500px">
+  - ``public-beta - public-beta``を選択する。
+    - <img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/0aa95265-342a-4885-9f56-6e8e5d327a6e" title="1_06_02_Push_public_beta_public_beta" width="500px">
 
-  - <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/b99c0724-1196-49b4-b6b4-f981538ef00f" alt="1_06_Push_PreviousLiveProductionVersion" title="1_06_Push_PreviousLiveProductionVersion" width="500px">
-
-7. 1つ前のAmongUsバージョンのダウンロードが開始される。
+7. 以前のAmongUsバージョンのダウンロードが開始される。
 
   - <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/002014da-4e03-425c-90d4-6ade6ef6cb66" alt="1_07_DownloadStart" title="1_07_DownloadStart" width="500px">
 
-8. ダウンロード完了後起動すると、1つ前のバージョンが起動する。
+8. ダウンロード完了後起動し, 必要なバージョンか確認する。
 
-  - <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/6ef5449e-8ec4-442a-8ccb-4e73459a4b5f" alt="1_08_2023328s" title="1_08_2023328s" width="500px">
+- <img src="https://github.com/ykundesu/SuperNewRoles/assets/104145991/6ef5449e-8ec4-442a-8ccb-4e73459a4b5f" alt="1_08_2023328s" title="1_08_2023328s" width="500px">
+
+  - 必要なバージョンと同じ物なら, ダウンロード完了。
+  - 必要なバージョンと別の物なら, 6へ戻り, 選択したものと別のバージョンを選択し再度ダウンロードを試みる。
 
 ## 2.全てのAmongUsバージョンを取得可能な方法
 
