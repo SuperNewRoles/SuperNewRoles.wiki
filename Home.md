@@ -12,6 +12,16 @@ SuperNewRolesはAmong UsのModです。<br><br>
   - © Innersloth LLC.
 
 # ⚠警告
+- 編集中 時間をおいてから確認して下さい
+
+# 🔵使用上の注意
+- 現在情報なし
+
+***
+<details><summary>過去の警告</summary><div>
+
+<details><summary>SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0以降)</summary><div>
+
 ## SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0以降)
 - 20231130作成
 - 過去の使用上の注意 [ [公開部屋再対応(ver.2.0.3.0以降)](#公開部屋再対応(ver.2.0.3.0以降)) ] とバージョン表記が同一なのは記載ミスではありません。
@@ -81,11 +91,7 @@ SuperNewRolesはAmong UsのModです。<br><br>
 - **公開されている部屋に参加したい場合, SNR公式Discordサーバで提供しているマッチメイキングシステムを利用してください**。
   - 詳細はこちら => [[マッチメイキングについて]]
 
-# 🔵使用上の注意
-- 現在情報なし
-
-***
-<details><summary>過去の警告</summary><div>
+</div></details>
 
 <details><summary>SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.2.0以前)。</summary><div>
 
@@ -97,7 +103,7 @@ SuperNewRolesはAmong UsのModです。<br><br>
   - タイトル変更
     - 「~~SHRモードを公開部屋で使用する時は, SNR v1.8.0.0 以降を使用しないで下さい。~~」<br>**=>** 「**SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません。**」
 
-<details><summary>現在の警告と共通の内容</summary><div>
+<details><summary>過去の警告 : [SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0以降)]と共通の内容</summary><div>
 
 <hr>
 
