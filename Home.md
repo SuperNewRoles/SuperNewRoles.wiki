@@ -42,11 +42,11 @@ SuperNewRolesはAmong UsのModです。<br><br>
 ***
 <details><summary>過去の警告</summary><div>
 
-<details><summary>SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0以降)</summary><div>
+<details><summary>SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0 ~ ver.2.2.0.1)</summary><div>
 
 ## SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0 ~ ver.2.2.0.1)
-- 20231130作成
-  - 当警告文が該当する, 最終バージョンが確定した為, 見出しを変更 (20240315)
+- 20231130作成 => [作成時の記述](https://github.com/SuperNewRoles/SuperNewRoles/wiki/Home/d0f6cb5e7cc3ac5bacfb2cdac82cdc334f9b55b2)
+  - 当警告文が該当する, 最終バージョンが確定した為, 見出しを変更しています (20240315)
 - 過去の使用上の注意 [ [公開部屋再対応(ver.2.0.3.0以降)](#公開部屋再対応(ver.2.0.3.0以降)) ] とバージョン表記が同一なのは記載ミスではありません。
 - 現在, 非導入者目線での公式サーバーのマッチングでは部屋が表示されません。
   - 非公開ルームから部屋コードで参加する事は可能です。
@@ -126,7 +126,7 @@ SuperNewRolesはAmong UsのModです。<br><br>
   - タイトル変更
     - 「~~SHRモードを公開部屋で使用する時は, SNR v1.8.0.0 以降を使用しないで下さい。~~」<br>**=>** 「**SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません。**」
 
-<details><summary>過去の警告 : [SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0以降)]と共通の内容</summary><div>
+<details><summary>過去の警告 : [SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0 ~ ver.2.2.0.1)]と共通の内容</summary><div>
 
 <hr>
 
