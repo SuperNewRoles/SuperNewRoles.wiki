@@ -9,5 +9,5 @@
 # 接続方法
 - SuperNewRolseを導入できるユーザの場合, SNRv2.2.0.1以降を起動すると自動的に, サーバリージョンに追加されます。<br><br>
 - Android 及び iOS(iPhone, iPad) ユーザーは以下のリンクに接続する事で, サーバリージョンに追加されます。
-  - https://add-cs.supernewroles.com/
-
+  - https://add-cs.supernewroles.com/<br><br>
+- switchユーザは接続する事ができません。
