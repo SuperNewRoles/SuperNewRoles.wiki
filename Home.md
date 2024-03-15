@@ -34,7 +34,16 @@ SuperNewRolesはAmong UsのModです。<br><br>
   - **この"SNRと現状が異なる件"に対し, TOH系列に質問する事はおやめください。**
 
 ## 誘導部屋は禁止事項です
+- 20240315記載<br><br>
 
+### 前提情報
+- 現在, 公式サーバーで通常モード以外の募集を行う事ができません。
+  - 公式サーバーで募集を行った場合, SNR導入者同士では正常に部屋が表示されますが, 非導入者目線では表示されていません。<br><br>
+- カスタムサーバではSuperHostRolesモードを使用する事ができます。SHRモードをプレイしたい場合はSuperNewRolesTokyoサーバに接続する事をお勧めいたします。
+  - <img src="https://github.com/SuperNewRoles/SuperNewRoles/assets/104145991/8a53834e-79eb-4103-adbf-f74cebf57127" alt="Android目線のSNRTokyoサーバのマッチメイキング" title="Android目線のSNRTokyoサーバのマッチメイキング" width="500px"><br>
+    - カスタムサーバに接続した場合, 非導入者目線でもSNRが導入された部屋が表示されます。
+    - カスタムサーバの公開では, 部屋名としてプレイヤー名が表示されます。<br><br>
+- SNRのマッチメイキングサービスは, 現在SuperNewRolesTokyoで作成された部屋に対応しておりません。
 
 # 🔵使用上の注意
 - 現在情報なし
