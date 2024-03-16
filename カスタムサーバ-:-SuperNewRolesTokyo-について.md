@@ -1,6 +1,6 @@
 # 謝辞
 - **SuperNewRolesTokyoサーバの運営費は, FanBoxにてご支援いただいた中から捻出しております。**
-- **支援者の方々, ありがとうございます。**
+- **支援者の皆様, ありがとうございます。**
 
 ## FanBoxについて
 - SuperNewRolesは, [FANBOX](https://supernewroles.fanbox.cc)にて支援を受け付けております！
