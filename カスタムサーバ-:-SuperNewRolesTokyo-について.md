@@ -11,3 +11,19 @@
 - Android 及び iOS(iPhone, iPad) ユーザーは以下のリンクに接続する事で, サーバリージョンに追加されます。
   - https://add-cs.supernewroles.com/<br><br>
 - switchユーザは接続する事ができません。
+
+# サーバリージョンがCustomServerのアドレスの入力ボックスと被りSNRTokyoサーバが選択できない問題について
+## 暫定対処法
+- [ダウンロード](#ダウンロード)に掲載している``remove_region.zip``をダウンロードして展開した後, 中の``remove.bat``を実行して下さい。
+- このbatファイルは, PC版 AmongUsのサーバリージョンを初期化する戻す物です。
+  - [北米, 欧州, アジア] のバニラサーバのみに戻します。
+
+### ダウンロード
+[remove_region.zip](https://github.com/SuperNewRoles/SuperNewRoles/files/14623776/remove_region.zip)
+
+### ``remove.bat``のコード
+```bat
+echo off
+xcopy /s "regionInfo.json" "%appdata%\..\LocalLow\InnerSloth\Among Us"
+pause
+```
