@@ -12,6 +12,9 @@
   - https://add-cs.supernewroles.com/<br><br>
 - switchユーザは接続する事ができません。
 
+# カスタムサーバーでできること
+- 16人以上での同時プレイ(/mp {人数}で最大人数を変更可能)
+
 # SuperNewRolesTokyoサーバが選択できない問題について
 - サーバリージョンがCustomServerのアドレスの入力ボックスと被り, SuperNewRolesTokyoサーバが選択できない問題について。
   - 以下の動作により, 対処をお願いいたします。
@@ -30,3 +33,7 @@ echo off
 xcopy /s "regionInfo.json" "%appdata%\..\LocalLow\InnerSloth\Among Us"
 pause
 ```
+
+## 使用サーバー
+- 処理サーバ：[Contabo](https://contabo.com/)のCPU6コア、メモリ16GB、東京サーバー
+- リバースプロキシサーバー：[Vultr](https://www.vultr.com/)の東京サーバー
