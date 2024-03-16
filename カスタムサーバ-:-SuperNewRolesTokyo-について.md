@@ -12,7 +12,10 @@
   - https://add-cs.supernewroles.com/<br><br>
 - switchユーザは接続する事ができません。
 
-# サーバリージョンがCustomServerのアドレスの入力ボックスと被りSNRTokyoサーバが選択できない問題について
+# SuperNewRolesTokyoサーバが選択できない問題について
+- サーバリージョンがCustomServerのアドレスの入力ボックスと被り, SuperNewRolesTokyoサーバが選択できない問題について。
+  - 以下の動作により, 対処をお願いいたします。
+
 ## 暫定対処法
 - [ダウンロード](#ダウンロード)に掲載している``remove_region.zip``をダウンロードして展開した後, 中の``remove.bat``を実行して下さい。
 - このbatファイルは, PC版 AmongUsのサーバリージョンを初期化する戻す物です。
