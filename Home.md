@@ -2,7 +2,7 @@ Welcome to the SuperNewRoles wiki!!<br>
 SuperNewRolesはAmong UsのModです。
 # 目次
 - [免責事項](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85)
-- 現在のMODの状況
+- [現在のMODの状況](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E7%8F%BE%E5%9C%A8%E3%81%AEmod%E3%81%AE%E7%8A%B6%E6%B3%81)
 - [⚠警告](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E8%AD%A6%E5%91%8A)
 - [使用上の注意](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F)
 
@@ -19,6 +19,10 @@ SuperNewRolesはAmong UsのModです。
 <hr>
 
 # 現在のMODの状況
+- 現在、ホストモードは重篤な動作不能バグのため、通常モード以外のバニラサーバー(アジア/北米/欧州)でのプレイは出来ません(2.2.1.0から)。
+  - プレイする際はカスタムサーバー([SuperNewRoles Tokyo](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B5%E3%83%BC%E3%83%90-%3A-SuperNewRolesTokyo-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))をご利用ください。
+    - 上記の関係上、現在Switchでのプレイは不可能となっております。あらかじめご了承ください。
+  - ホストモード関連の役職のバグ修正はバニラサーバーでのプレイが出来ない件の修正が終わってからになります。
 
 # ⚠警告
 ## 誘導部屋の作成及び誘導部屋への参加は禁止です
