@@ -1,5 +1,10 @@
 Welcome to the SuperNewRoles wiki!!<br>
-SuperNewRolesはAmong UsのModです。<br><br>
+SuperNewRolesはAmong UsのModです。
+# 目次
+- [免責事項](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E5%85%8D%E8%B2%AC%E4%BA%8B%E9%A0%85)
+- 現在のMODの状況
+- [⚠警告](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E8%AD%A6%E5%91%8A)
+- [使用上の注意](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F)
 
 # 免責事項
 - 原文
@@ -12,6 +17,8 @@ SuperNewRolesはAmong UsのModです。<br><br>
   - © Innersloth LLC.
 
 <hr>
+
+# 現在のMODの状況
 
 # ⚠警告
 ## 誘導部屋の作成及び誘導部屋への参加は禁止です
