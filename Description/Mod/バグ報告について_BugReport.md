@@ -6,6 +6,7 @@
     - [テンプレート](#テンプレート)
   - [logの取得方法](#logの取得方法)
     - [自動的に保存されている物を取得する方法](#自動的に保存されている物を取得する方法)
+    - [Among Us終了時に自動的にログを退避する方法](#AmongUs終了時に自動的にログを退避する方法)
     - [任意のタイミングでコマンドを使用して保存する方法](#任意のタイミングでコマンドを使用して保存する方法)
       - [保存方法](#保存方法)
         - [キーボードコマンド](#キーボードコマンド)
@@ -29,6 +30,12 @@
 ```
 ## logの取得方法
 ### 自動的に保存されている物を取得する方法
+- 此処に保存されているログは**再起動によって上書きされます**
+  - バグ発生時, すぐ報告するようにして下さい。
+  - もしくは, ゲーム終了後 別の場所に一時保管し, 上書きされることを防止するようにして下さい。
+
+<details><summary>自動的に保存されている物を取得する方法 説明</summary>
+
 1. SNRが入っているフォルダを開く
    - <img src="https://user-images.githubusercontent.com/104145991/209708969-533ab726-daa7-4305-a46a-5077f39b5a0f.png" alt="log取得方法_自動保存" title="log取得方法_自動保存" width="50%" height="50%">
 
@@ -39,12 +46,43 @@
 
 3. .LogOutput.logが有る為、それを開かずにDiscordにドラックアンドドロップで提出
    - <img src="https://user-images.githubusercontent.com/104145991/209709133-d78dfc02-36ce-41f0-b020-f3ec5d638386.png" alt="log取得方法_自動保存" title="log取得方法_自動保存" width="25%" height="25%">
-   - **起動しなおしたら上書きされるため、即提出か別の場所に一時保管してください。**
+
+</details>
+
+<hr>
+
+### AmongUs終了時に自動的にログを退避する方法
+- アプリケーション終了時にログを退避し、上書きを防止するツールを提供しています。
+
+#### ツール
+- SNRを導入しているフォルダの Among Us.exeと同階層に置いて使用するバージョン
+  - [AutomaticLogEvacuation_Ver_CD.zip](https://github.com/user-attachments/files/16312907/AutomaticLogEvacuation_Ver_CD.zip)
+  - コード => https://github.com/SuperNewRoles/SuperNewRoles/blob/master/SNRDevTools/AutomaticLogEvacuation_Ver_CD.bat
+
+<details><summary>使用方法</summary>
+
+#### 使用方法
+
+1. SNRが導入されているAmong Usフォルダの, Among Us.exeと同じ階層にバッチファイルを置く。
+  - <img src="https://github.com/user-attachments/assets/b6ed9777-5abb-44e4-beda-3dd6fe4dcfd0" alt="" title="" width="500px">
+2. バッチファイルをダブルクリックで起動する。
+  - <img src="https://github.com/user-attachments/assets/505705df-73fa-4e46-87ea-b2e52ce10486" alt="" title="" width="500px">
+3. Among Usを終了する(クラッシュも含む)
+  - この画面がすぐ閉じて確認できないのは正常な挙動です。
+  - <img src="https://github.com/user-attachments/assets/7e6b2666-3e24-47d3-8ad4-2494c540c2b9" alt="" title="" width="500px">
+4. 退避先は``~\STEAM\steamapps\common\SNR導入Among Usフォルダ名\SuperNewRoles\AutoSaveLogFolder``です。
+  - <img src="https://github.com/user-attachments/assets/14f3b32c-fc10-4b75-b3f8-446a00e93cd9" alt="" title="" width="500px">
+
+</details>
+
+<hr>
 
 ### 任意のタイミングでコマンドを使用して保存する方法
 - 保存方法は2種類あります。
 - fileの保存場所のパスは``~\STEAM\steamapps\common\SNR導入Among Usフォルダ名\SuperNewRoles\SaveLogFolder``です。
 #### 保存方法
+<details><summary>保存方法 詳細</summary>
+
 ##### キーボードコマンド
 - ``左Shift`` + ``右Shift`` + ``S``
   - <img src="https://user-images.githubusercontent.com/104145991/215004469-9df426a9-e5c8-4581-aa2a-686253994979.png" alt="log保存方法_キーボードコマンド" title="log保存方法_キーボードコマンド" width="50%" height="50%">
@@ -82,3 +120,4 @@
         - ChatCommandVia:
           - チャットコマンドを使用し、引数が無かった場合に付けられる名前です。
 
+</details>
