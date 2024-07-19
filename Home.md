@@ -19,11 +19,10 @@ SuperNewRolesはAmong UsのModです。
 <hr>
 
 # 現在のMODの状況
-- 現在、ホストモードは重篤な動作不能バグのため、通常モード以外のバニラサーバー(アジア/北米/欧州)でのプレイは出来ません(2.2.1.0から)。
-  - プレイする際はカスタムサーバー([SuperNewRoles Tokyo](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B5%E3%83%BC%E3%83%90-%3A-SuperNewRolesTokyo-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6))をご利用ください。
-    - 上記の関係上、現在Switchでのプレイは不可能となっております。あらかじめご了承ください。
-  - ホストモード関連の役職のバグ修正は、バニラサーバーでのプレイが出来ない件の修正が終わってからになります。
-- 詳しくは[使用上の注意](https://github.com/SuperNewRoles/SuperNewRoles/wiki#%E4%BD%BF%E7%94%A8%E4%B8%8A%E3%81%AE%E6%B3%A8%E6%84%8F)を御覧ください。
+- SuperHostRolesモードは現在β版です。
+バグが多い見込みですので、よければ[公式サーバー](https://discord.gg/Cqfwx82ynN)にてご報告いただけると幸いです。
+- マッチメイキングは現在未対応です。
+対応まで今しばらくお待ちください。
 
 # ⚠警告
 ## 誘導部屋の作成及び誘導部屋への参加は禁止です。
@@ -57,7 +56,14 @@ SuperNewRolesはAmong UsのModです。
 ### 自分だけなら良いっしょｗが積み上がると最悪全てのMODが禁止されてもおかしくないので、ご協力のほど何卒よろしくお願い致します。
 
 # 🔵使用上の注意
-## SuperNewRolesは現在公式サーバーで,SuperHostRoles含むモード設定を使用する事ができません
+- SuperHostRolesモードはβ版です。
+バグが多い見込みですので、承知の上ご使用ください。
+
+***
+<details><summary>過去の警告</summary><div>
+
+<details><summary>SuperNewRolesは現在公式サーバーで,SuperHostRoles含むモード設定を使用する事ができません(～2.3.0.2)</summary><div>
+
 - 20240315記載
 
 ### 現状纏め
@@ -72,9 +78,7 @@ SuperNewRolesはAmong UsのModです。
   - TownOfHost系列と制御方法が異なる為, SuperHostRoles使用不可の状況と TOH系列の使用可否の状態は, 関係していません。
   - **この"SNRと現状が異なる件"に対し, TOH系列に質問する事はおやめください。**
 
-
-***
-<details><summary>過去の警告</summary><div>
+</div></details>
 
 <details><summary>SuperNewRolesは現在非導入者向けに公開部屋を開く事はできません(ver.2.0.3.0 ~ ver.2.2.0.1)</summary><div>
 
