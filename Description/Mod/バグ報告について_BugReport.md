@@ -55,7 +55,9 @@
 ### 任意のタイミングでコマンドを使用して保存する方法
 - 保存方法は2種類あります。
 - fileの保存場所のパスは``~\STEAM\steamapps\common\SNR導入Among Usフォルダ名\SuperNewRoles\SaveLogFolder``です。
+
 #### 保存方法
+
 <details><summary>保存方法 詳細</summary>
 
 ##### キーボードコマンド
@@ -66,6 +68,8 @@
   - <img src="https://user-images.githubusercontent.com/104145991/215004670-7e1f850e-abcc-4c86-8aaf-56497d5e67fe.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド" width="50%" height="50%">
   - <img src="https://user-images.githubusercontent.com/104145991/215004675-7bada639-6a0c-43e1-a884-25b38b919dc2.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド" width="50%" height="50%">
   - <img src="https://user-images.githubusercontent.com/104145991/215004678-e0c4ed0c-a682-4b04-8c72-1bebfe75ab05.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド
+
+</details>
 
 <hr>
 
@@ -93,8 +97,6 @@
 - SNRを導入しているフォルダの Among Us.exeと同階層に置いて使用するバージョン
   - [AutomaticLogEvacuation_Ver_CD.zip](https://github.com/user-attachments/files/16312907/AutomaticLogEvacuation_Ver_CD.zip)
   - コード => https://github.com/SuperNewRoles/SuperNewRoles/blob/master/SNRDevTools/AutomaticLogEvacuation_Ver_CD.bat
-
-</details>
 
 <hr>
 
