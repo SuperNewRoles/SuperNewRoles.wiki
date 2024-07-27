@@ -84,7 +84,21 @@
 <details><summary>使用方法</summary>
 
 #### 設定方法
-- modの設定から「」を有効にする
+- 1. modの設定から「試合終了時ログをコピーする」を有効にする
+  - <img src="https://github.com/user-attachments/assets/db756b1e-7244-41ea-936b-8ccb89be4552" alt="試合終了時ログをコピーする" title="試合終了時ログをコピーする" width="500px">
+- 2. ``~\STEAM\steamapps\common\SNR導入Among Usフォルダ名\SuperNewRoles\AutoSaveLogFolder``に待避される。
+  - <img src="https://github.com/user-attachments/assets/c8b0b366-1f73-4274-8dcf-53cada21658d" alt="AutoSaveLogFolder" title="AutoSaveLogFolder" width="500px">
+  - ファイル名は``yyyyMMdd_hhmm_SNR_vバージョン_機体情報(*1)_GameCount_x(*2)_master(*3)_LogOutput.log``になります
+    - *1
+      - Host : そのログがホスト時の物である事をしめします。
+      - Guest : そのログがゲスト時の物である事をしめします。
+    - *2
+      - そのログが、Among Usを起動してから何試合目の物かが記載されます。
+      - イントロ画面表示時にカウントされます
+    - *3
+      - ブランチ名が記載されます。
+        - 基本的に``master``と表記されます。
+        - FANBOXで公開している開発版はその時々の対応する名前になります。
 
 </details>
 
@@ -97,8 +111,6 @@
 - SNRを導入しているフォルダの Among Us.exeと同階層に置いて使用するバージョン
   - [AutomaticLogEvacuation_Ver_CD.zip](https://github.com/user-attachments/files/16312907/AutomaticLogEvacuation_Ver_CD.zip)
   - コード => https://github.com/SuperNewRoles/SuperNewRoles/blob/master/SNRDevTools/AutomaticLogEvacuation_Ver_CD.bat
-
-<hr>
 
 <details><summary>使用方法</summary>
 
