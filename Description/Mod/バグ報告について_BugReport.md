@@ -94,6 +94,10 @@
   - [AutomaticLogEvacuation_Ver_CD.zip](https://github.com/user-attachments/files/16312907/AutomaticLogEvacuation_Ver_CD.zip)
   - コード => https://github.com/SuperNewRoles/SuperNewRoles/blob/master/SNRDevTools/AutomaticLogEvacuation_Ver_CD.bat
 
+</details>
+
+<hr>
+
 <details><summary>使用方法</summary>
 
 #### 使用方法
