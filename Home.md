@@ -42,7 +42,7 @@ SuperNewRolesはAmong UsのModです。
 </div></details>
 
 ### でもそれだと人が集まらないから野良の人を集めたい！　そんな時は……
-- [SuperNewRolesTokyo](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B5%E3%83%BC%E3%83%90%3ASuperNewRolesTokyo%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)で部屋を立てて公開すると、部屋名がランダムネームになる前と同じ(要するにホストの名前が部屋名として表示される)になります。
+- [SuperNewRolesTokyo](https://github.com/SuperNewRoles/SuperNewRoles/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%B5%E3%83%BC%E3%83%90%EF%BC%9ASuperNewRolesTokyo-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)で部屋を立てて公開すると、部屋名がランダムネームになる前と同じ(要するにホストの名前が部屋名として表示される)になります。
 - (2024/03/15現在)通常モードのみですが、公式サーバー(アジア/北米/欧州)で部屋を立てて公開すると、[SNR公式discordサーバーのマッチメイキング](https://discord.gg/Cqfwx82ynN)に表示されます。
   - 導入者目線に限り、公開されているMOD部屋はゲーム内マッチングに表示されます。
 - 上記をぜひご利用ください！
