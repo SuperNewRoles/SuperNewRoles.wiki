@@ -75,7 +75,7 @@
 - ``/sl``又は``/SaveLog``
   - <img src="https://user-images.githubusercontent.com/104145991/215004670-7e1f850e-abcc-4c86-8aaf-56497d5e67fe.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド" width="50%" height="50%">
   - <img src="https://user-images.githubusercontent.com/104145991/215004675-7bada639-6a0c-43e1-a884-25b38b919dc2.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド" width="50%" height="50%">
-  - <img src="https://user-images.githubusercontent.com/104145991/215004678-e0c4ed0c-a682-4b04-8c72-1bebfe75ab05.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド
+  - <img src="https://user-images.githubusercontent.com/104145991/215004678-e0c4ed0c-a682-4b04-8c72-1bebfe75ab05.png" alt="log保存方法_チャットコマンド" title="log保存方法_チャットコマンド" width="50%" height="50%">
 
 </details>
 
