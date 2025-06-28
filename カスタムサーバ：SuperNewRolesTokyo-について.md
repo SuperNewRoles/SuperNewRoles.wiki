@@ -25,7 +25,10 @@
   - [北米, 欧州, アジア] のバニラサーバのみに戻します。
 
 ### ダウンロード
-[remove_region.zip](https://github.com/SuperNewRoles/SuperNewRoles/files/14623776/remove_region.zip)
+- Among Us v2024.10.29 以前
+  - [remove_region.zip](https://github.com/SuperNewRoles/SuperNewRoles/files/14623776/remove_region.zip)
+- Among Us v16.0.0 以降
+  - [remove_region.zip](https://github.com/user-attachments/files/20960349/remove_region.zip)
 
 ### ``remove.bat``のコード
 ```bat
