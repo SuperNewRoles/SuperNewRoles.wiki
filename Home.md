@@ -19,8 +19,9 @@ SuperNewRolesはAmong UsのModです。
 <hr>
 
 # 現在のMODの状況
-- SuperHostRolesモードは現在β版です。
-バグが多い見込みですので、よければ[公式サーバー](https://discord.gg/Cqfwx82ynN)にてご報告いただけると幸いです。
+> [!WARNING]
+> **現在、SHRモードは 未実装です**( = 未だ 実装していません)<br>
+> 実装予定は未定です
 - マッチメイキングは現在未対応です。
 対応まで今しばらくお待ちください。
 
@@ -56,8 +57,12 @@ SuperNewRolesはAmong UsのModです。
 ### 自分だけなら良いっしょｗが積み上がると最悪全てのMODが禁止されてもおかしくないので、ご協力のほど何卒よろしくお願い致します。
 
 # 🔵使用上の注意
-- SuperHostRolesモードはβ版です。
-バグが多い見込みですので、承知の上ご使用ください。
+> [!WARNING]
+> **現在、SHRモードは 未実装です**( = 未だ 実装していません)<br>
+> 実装予定は未定です<br>
+> <br>
+> 通常モードのPC以外との**クロスプレイは、Starlightを使用して起動している、Androidとのみ可能**です。<br>
+> 詳細は[公式Discord Serverの「#android版について」](https://discord.com/channels/1019959796289523832/1420637988479570031)をご確認ください。
 
 ***
 <details><summary>過去の警告</summary><div>
@@ -236,6 +241,13 @@ SuperNewRolesはAmong UsのModです。
 <hr>
 
 <details><summary>過去の使用上の注意</summary><div>
+
+<details><summary>SuperHostRolesモードはβ版(~ver.2.7.0.2)</summary><div>
+
+- SuperHostRolesモードはβ版です。
+- バグが多い見込みですので、承知の上ご使用ください。
+
+</div></details>
 
 <details><summary>公開部屋再対応(ver.2.0.3.0以降)</summary><div>
 
