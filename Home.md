@@ -1,3 +1,8 @@
+# このwikiはもう更新されていません
+### 最新のwikiは[コチラ](https://wiki.supernewroles.com/ja/home)
+
+<hr>
+
 Welcome to the SuperNewRoles wiki!!<br>
 SuperNewRolesはAmong UsのModです。
 # 目次
